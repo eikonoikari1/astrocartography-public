@@ -1,0 +1,36 @@
+{
+  "id": "sample-new-york-1990-06-15",
+  "birth": {
+    "date": "1990-06-15",
+    "time": "08:30",
+    "timezone": "America/New_York",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "confidence": "exact",
+    "placeName": "New York"
+  },
+  "natal": {
+    "planets": {
+      "Sun": { "sign": "Gemini", "degree": 24.15, "house": 11, "retrograde": false },
+      "Moon": { "sign": "Pisces", "degree": 15.64, "house": 8, "retrograde": false },
+      "Mercury": { "sign": "Gemini", "degree": 5.73, "house": 11, "retrograde": false },
+      "Venus": { "sign": "Taurus", "degree": 18.80, "house": 10, "retrograde": false },
+      "Mars": { "sign": "Aries", "degree": 11.06, "house": 9, "retrograde": false },
+      "Jupiter": { "sign": "Cancer", "degree": 15.89, "house": 12, "retrograde": false },
+      "Saturn": { "sign": "Capricorn", "degree": 24.03, "house": 6, "retrograde": true },
+      "Uranus": { "sign": "Capricorn", "degree": 8.16, "house": 6, "retrograde": true },
+      "Neptune": { "sign": "Capricorn", "degree": 13.72, "house": 6, "retrograde": true },
+      "Pluto": { "sign": "Scorpio", "degree": 15.40, "house": 4, "retrograde": true }
+    },
+    "aspects": [
+      { "p1": "Sun", "p2": "Moon", "type": "square", "orb": 8.51 },
+      { "p1": "Moon", "p2": "Venus", "type": "sextile", "orb": 3.17 },
+      { "p1": "Moon", "p2": "Neptune", "type": "sextile", "orb": 1.92 },
+      { "p1": "Mars", "p2": "Jupiter", "type": "square", "orb": 4.84 },
+      { "p1": "Venus", "p2": "Pluto", "type": "opposition", "orb": 3.40 },
+      { "p1": "Jupiter", "p2": "Saturn", "type": "opposition", "orb": 8.14 },
+      { "p1": "Jupiter", "p2": "Uranus", "type": "opposition", "orb": 7.73 }
+    ],
+    "dayChart": true
+  }
+}
